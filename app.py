@@ -3,7 +3,7 @@ import os
 
 app = Flask(__name__)
 
-APP_NAME = os.getenv("APP_NAME", "Hello Docker World From DEV")
+APP_NAME = os.getenv("APP_NAME", "Hello Docker World From DEV !!!!!!")
 
 @app.route("/")
 def home():
